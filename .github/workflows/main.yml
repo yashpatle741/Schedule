@@ -1,13 +1,13 @@
 name: Schedule job
 
 on:
- schedule:
-   - cron: "0 0 * * *"
+  schedule:
+    - cron: "0 0 * * *"
 
 jobs:
- re-script:
- runs-on: ubuntu-latest
+  re-script:
+    runs-on: ubuntu-latest
 
- steps:
-   -  name: print message
-      run: "Schedule workflow"
+    steps:
+      - name: Print message
+        run: echo "Schedule workflow"
